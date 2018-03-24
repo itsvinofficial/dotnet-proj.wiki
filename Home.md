@@ -1,11 +1,11 @@
 Welcome to the dotnet-proj wiki!
 
-****Documentations******
+## Documentations
 
 * Project Timeline -		Care of (Alvin)	(Done)
 * Project Charter -		Care of (Alvin and Janine) (Done)
 
-***User Interface****
+## User Interface
 
 * Home Screen / Main Menu   - 	Care of (John Viane and Janine)		March 6,2018 (Done)
 * Splash Screen Layout - 		Care of (John Viane and Janine)		March 9,2018 (Done)
@@ -15,9 +15,9 @@ Welcome to the dotnet-proj wiki!
 * About Screen - 			Care of (John Viane)			March 9,2018 (Done)
 
 
-****Functionality****
+## Functionality
 
-Buttons Functions 
+**Buttons Functions **
 
 * Button 1(PLAY) - 	 	 Care of (Miguel) 	March 6,2018 (Done)
 * Button 2(LEADERBOARD) -   	 Care of (Miguel)	March 6,2018 (Done)
@@ -43,7 +43,7 @@ Buttons Functions
 * Main Game Functionality (Full System Running)   Care of (Miguel) March 24,2018(Done)
 
 
-****System Testing and Corrections****
+## System Testing and Corrections
 * Test Run of Application 			Care of (Janine)	March 24,2018 (Done)
 * Layout Corrections/button Corrections		Care of (Janine)	March 24,2018 (Done)
 * Button Functionalities				Care of (Janine)	March 24,2018 (Done)
